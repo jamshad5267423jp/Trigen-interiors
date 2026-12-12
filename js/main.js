@@ -1,6 +1,6 @@
 
 (function(){
- const WA_NUMBER="923001234567"; // Replace with official Trigen WhatsApp number.
+ const WA_NUMBER="923192511803"; // Replace with official Trigen WhatsApp number.
  const catalogue=window.TRIGEN_CATALOGUE||{};
  const allItems=Object.entries(catalogue).flatMap(([slug,items])=>items.map(item=>({...item,slug})));
  function wa(item){return "https://wa.me/"+WA_NUMBER+"?text="+encodeURIComponent("Hello Trigen Interiors, I am interested in "+item.name+". Please share details and a quotation.");}
